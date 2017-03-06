@@ -11,7 +11,7 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 3. [Building the  Docker Images](#Building the  Docker Images)
 4. [Running the Rabix executor](#Running the Rabix executor)
 
-## Required Software
+##Required Software
 * [Docker](https://www.docker.com/docker-ubuntu)
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
@@ -24,10 +24,10 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
  * Python=2.7
  * samtools=1.3
 
-## Setting up the Environment
+##Setting up the Environment
 To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
 
-### Install Docker (Ubuntu)
+###Install Docker (Ubuntu)
 * sudo apt-get update
 * sudo apt-get install apt-transport-https ca-certificates
 * sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D

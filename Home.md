@@ -7,11 +7,11 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 
 # Table of Contents
 1. [Required Software](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#required-software)
-2. [Setting up the Environment](#Setting up the Environment)
-3. [Building the  Docker Images](#Building the  Docker Images)
-4. [Running the Rabix executor](#Running the Rabix executor)
+2. [Setting up the Environment](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#setting-up-the-environment)
+3. [Building the  Docker Images](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#building-the--docker-images)
+4. [Running the Rabix executor](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#running-the-rabix-executor)
 
-##Required Software
+## Required Software
 * [Docker](https://www.docker.com/docker-ubuntu)
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)

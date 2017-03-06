@@ -111,7 +111,7 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 ```
 
 ## Running the Rabix Executor
-To Run Rabix:
+To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.
 ```
     ./rabix-backend-local-1.0.0-rc3/rabix cloudneo.cwl inputs.json
 ```

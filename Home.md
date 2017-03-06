@@ -9,7 +9,8 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 1. [Required Software](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#required-software)
 2. [Setting up the Environment](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#setting-up-the-environment)
 3. [Building the  Docker Images](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#building-the--docker-images)
-4. [Running/Testing the CWL with the Rabix executor](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#running-the-rabix-executor)
+4. [Download reference files](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#download-reference-files)
+5. [Running/Testing the CWL with the Rabix executor](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#running-the-rabix-executor)
 
 ## Required Software
 * [Docker](https://www.docker.com/docker-ubuntu)
@@ -115,6 +116,12 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	docker build -t vcf-parser:cloudneo dockerfiles/vcf-parser/Dockerfile .
 	
 ```
+
+## Download reference files
+1. Variant Effect Predictor reference file: [homo_sapiens_vep_83_GRCh37.tar.gz](http://ftp.ensembl.org/pub/grch37/release-83/variation/VEP/homo_sapiens_vep_83_GRCh37.tar.gz).
+2. hlaminer/IMGT database: [HLA-I_II_CDS.fasta](https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/HLA-I_II_CDS.fasta). The reference files can be obtained from the [same link](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
+> instructions to build the IMGT/HLA database are here on [hlaminer github repository](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
+3. Hg19 GTF file: [Homo_sapiens.GRCh37.75.gtf.gz](http://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz)
 
 ## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.

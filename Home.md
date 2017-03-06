@@ -9,6 +9,7 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 1. [Required Software](#Required Software)
 2. [Setting up the Environment](#Setting up the Environment)
 3. [Building the  Docker Images](#Building the  Docker Images)
+4. [Running the Rabix executor](#Running the Rabix executor)
 
 ## Required Software
 * [Docker](https://www.docker.com/docker-ubuntu)
@@ -109,3 +110,8 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	
 ```
 
+## Running the Rabix Executor
+To Run Rabix:
+```
+    ./rabix-backend-local-1.0.0-rc3/rabix cloudneo.cwl inputs.json
+```

@@ -9,7 +9,7 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 1. [Required Software](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#required-software)
 2. [Setting up the Environment](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#setting-up-the-environment)
 3. [Building the  Docker Images](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#building-the--docker-images)
-4. [Running the Rabix executor](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#running-the-rabix-executor)
+4. [Running/Testing the CWL with the Rabix executor](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#running-the-rabix-executor)
 
 ## Required Software
 * [Docker](https://www.docker.com/docker-ubuntu)
@@ -110,7 +110,7 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	
 ```
 
-## Running the Rabix Executor
+## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.
 ```
     ./rabix-backend-local-1.0.0-rc3/rabix cloudneo.cwl inputs.json

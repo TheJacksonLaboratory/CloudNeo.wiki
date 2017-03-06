@@ -62,7 +62,7 @@ wget https://github.com/rabix/bunny/releases/download/v1.0.0-rc3/rabix-1.0.0-rc3
 ### Clone the CloudNeo repository:
 To download the CloudNeo repository
 ```
-git clone https://github.com/Duke-GCB/GGR-cwl.wiki.git
+git clone https://github.com/TheJacksonLaboratory/CloudNeo.git
 ```
 * If git is not installed, install it with 
 ```

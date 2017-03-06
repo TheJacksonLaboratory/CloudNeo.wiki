@@ -80,9 +80,9 @@ Because of Licensing requirements, we are not providing the Docker images by the
 > ***Important Note:***
 There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the author  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
 
-> Note: Before you build the image, you need to download the netMHCpan software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.3.0a version and also check the Dockerfile file to see if the .tar.gz file name matches.This version uses Linux version to develop the Docker image.
+> ***Note:*** Before you build the image, you need to download the netMHCpan software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.3.0a version and also check the Dockerfile file to see if the .tar.gz file name matches.This version uses Linux version to develop the Docker image.
 
-> Note: Before you build the image, you need to download the netMHC software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.4.0a version and also check the Dockerfile file to see if the .tar.gz file name matches. This version uses Linux version to develop the Docker image.
+> ***Note:*** Before you build the image, you need to download the netMHC software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.4.0a version and also check the Dockerfile file to see if the .tar.gz file name matches. This version uses Linux version to develop the Docker image.
 
 ```
 	# build bwa=0.7.13 image
@@ -122,3 +122,5 @@ To test the CWL with Rabix, we have included some example sample files in the gi
     ./rabix-backend-local-1.0.0-rc3/rabix cloudneo.cwl inputs.json
 ```
 > See [example output](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/example-output) after running Rabix on CloudNeo CWL.
+
+

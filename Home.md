@@ -14,6 +14,14 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 * [Docker](https://www.docker.com/docker-ubuntu)
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
+* Docker images / software versions
+ * bwa=v0.7.13
+ * hlaminer=v.13
+ * Polysolver=v.10
+ * netMHC=v4.0a 
+ * netMHCpan=v3.0a
+ * Python=2.7
+ * samtools=1.3
 
 ## Setting up the Environment
 To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
@@ -34,18 +42,27 @@ To setup the environment we need to install Docker, Java and Rabix (mainly for t
 * sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
 * sudo chmod g+rwx "/home/$USER/.docker" -R
 
+> Full instructions to install Docker are avialable on [Docker Install Page](https://www.docker.com/docker-ubuntu)
+
 ### Install Java:
 * Download the Java JDK from this url: http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
-* export JAVA_HOME=<YOUR INSTALLATION DIRECTORY>
-* export PATH="$JAVA_HOME/bin:$PATH"
+``` 
+export JAVA_HOME=<YOUR INSTALLATION DIRECTORY>
+export PATH="$JAVA_HOME/bin:$PATH"
+```
 
 ### Download Rabix:
 * Download Rabix from here: https://github.com/rabix/bunny
 * To download and extract Rabix executor on Ubuntu:
-* wget https://github.com/rabix/bunny/releases/download/v1.0.0-rc3/rabix-1.0.0-rc3.tar.gz && tar -xvf rabix-1.0.0-rc3.tar.gz
+```
+wget https://github.com/rabix/bunny/releases/download/v1.0.0-rc3/rabix-1.0.0-rc3.tar.gz && tar -xvf rabix-1.0.0-rc3.tar.gz
+```
 
 ### Clone the CloudNeo repository:
-* git clone https://github.com/Duke-GCB/GGR-cwl.wiki.git
+To download the CloudNeo repository
+```
+git clone https://github.com/Duke-GCB/GGR-cwl.wiki.git
+```
 * If git is not installed, install it with 
 ```
 sudo apt-get install git-core
@@ -60,7 +77,7 @@ To build the docker image, run the below commands. The command assume that you a
 Because of Licensing requirements, we are not providing the Docker images by themselves. We have provided the "Dockerfiles"  required to do build the images. Please follow the below commands to build the images.
 
 > ***Important Note:***
-There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the author after the after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
+There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the author  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
 
 ```
 	# build bwa=0.7.13 image

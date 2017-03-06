@@ -24,10 +24,10 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
  * Python=2.7
  * samtools=1.3
 
-##Setting up the Environment
+## Setting up the Environment
 To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
 
-###Install Docker (Ubuntu)
+### Install Docker (Ubuntu)
 * sudo apt-get update
 * sudo apt-get install apt-transport-https ca-certificates
 * sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
@@ -88,9 +88,11 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	docker build -t hlaminer:cloudneo dockerfiles/hlaminer/Dockerfile .
 	
 	# build netmhcpan=3.0a image
+        ## Important: before you build the image, you need to download the netMHCpan software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.3.0a version and also check the Dockerfile file to see if the .tar.gz file name matches.
 	docker build -t netmhcpan:cloudneo dockerfiles/netMHCpan.v3.0a/Dockerfile .
 	
 	# build netmhc=4.0a image
+        ## Important: before you build the image, you need to download the netMHC software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.4.0a version and also check the Dockerfile file to see if the .tar.gz file name matches. This version uses Linux version to develop the Docker image.
 	docker build -t netmhc:cloudneo dockerfiles/netMHC.v4.0a/Dockerfile .
 
 	# build polysolver image

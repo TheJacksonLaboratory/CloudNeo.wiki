@@ -16,6 +16,8 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
 
 ## Setting up the Environment
+To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
+
 ### Install Docker (Ubuntu)
 * sudo apt-get update
 * sudo apt-get install apt-transport-https ca-certificates
@@ -42,11 +44,17 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 * To download and extract Rabix executor on Ubuntu:
 * wget https://github.com/rabix/bunny/releases/download/v1.0.0-rc3/rabix-1.0.0-rc3.tar.gz && tar -xvf rabix-1.0.0-rc3.tar.gz
 
+### Clone the CloudNeo repository:
+* git clone https://github.com/Duke-GCB/GGR-cwl.wiki.git
+** If git is not installed, install it with 
+```
+sudo apt-get install git-core
+```
 
 ## Building the  Docker Images
 
 The Dockerfiles used to develop the workflow are provided in the folder 'dockerfiles'.
-To build the docker image, run:
+To build the docker image, run the below commands. The command assume that you are in the CloudNeo directory.
 
 ```
 	# build bwa=0.7.13 image

@@ -16,6 +16,31 @@ The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
 
 ## Setting up the Environment
+### Install Docker (Ubuntu)
+* sudo apt-get update
+* sudo apt-get install apt-transport-https ca-certificates
+* sudo apt-key adv --keyserver hkp://p80.pool.sks-keyservers.net:80 --recv-keys 58118E89F3A912897C070ADBF76221572C52609D
+* Open the /etc/apt/sources.list.d/backports.list file in your favorite editor.
+ - vim /etc/apt/sources.list.d/backports.list
+ - Add "deb https://apt.dockerproject.org/repo debian-jessie main" to the file
+* sudo apt-get update
+* sudo apt-cache policy docker-engine	
+* sudo apt-get install docker-engine
+* sudo service docker start
+* sudo gpasswd -a ${USER} docker
+* sudo service docker restart
+* sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
+* sudo chmod g+rwx "/home/$USER/.docker" -R
+
+### Install Java:
+* Download the Java JDK from this url: http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html
+* export JAVA_HOME=<YOUR INSTALLATION DIRECTORY>
+* export PATH="$JAVA_HOME/bin:$PATH"
+
+### Download Rabix:
+* Download Rabix from here: https://github.com/rabix/bunny
+* To download and extract Rabix executor on Ubuntu:
+* wget https://github.com/rabix/bunny/releases/download/v1.0.0-rc3/rabix-1.0.0-rc3.tar.gz && tar -xvf rabix-1.0.0-rc3.tar.gz
 
 
 ## Building the  Docker Images

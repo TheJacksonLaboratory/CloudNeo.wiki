@@ -6,7 +6,7 @@ This repository has the [CWL](http://www.commonwl.org/) implementation of CloudN
 The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went live in Nov 2015 when the CWL spec was still in Draft 2. There are differences between the `draft-2` and the version `v.1.0`.
 
 # Table of Contents
-1. [Required Software](#Required Software)
+1. [Required Software](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#required-software)
 2. [Setting up the Environment](#Setting up the Environment)
 3. [Building the  Docker Images](#Building the  Docker Images)
 4. [Running the Rabix executor](#Running the Rabix executor)

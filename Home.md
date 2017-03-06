@@ -46,7 +46,7 @@ To setup the environment we need to install Docker, Java and Rabix (mainly for t
 
 ### Clone the CloudNeo repository:
 * git clone https://github.com/Duke-GCB/GGR-cwl.wiki.git
-** If git is not installed, install it with 
+* If git is not installed, install it with 
 ```
 sudo apt-get install git-core
 ```
@@ -55,6 +55,12 @@ sudo apt-get install git-core
 
 The Dockerfiles used to develop the workflow are provided in the folder 'dockerfiles'.
 To build the docker image, run the below commands. The command assume that you are in the CloudNeo directory.
+
+> ***Important Note:***
+Because of Licensing requirements, we are not providing the Docker images by themselves. We have provided the "Dockerfiles"  required to do build the images. Please follow the below commands to build the images.
+
+> ***Important Note:***
+There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the author after the after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
 
 ```
 	# build bwa=0.7.13 image

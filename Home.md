@@ -138,6 +138,6 @@ To test the CWL with Rabix, we have included some example sample files in the gi
 ```
     ./rabix-backend-local-1.0.0-rc3/rabix cloudneo.cwl inputs.json
 ```
-> See [example output](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/example-output) after running Rabix on CloudNeo CWL.
+> See [example log](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/example-output) after running Rabix on CloudNeo CWL.
 
 

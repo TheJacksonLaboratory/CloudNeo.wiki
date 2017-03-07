@@ -3,7 +3,7 @@
 ## Overview
 
 This repository has the [CWL](http://www.commonwl.org/) implementation of CloudNeo: A cloud pipeline for identifying patient-specific tumor neoantigen.
-The workflow was developed on Seven Bridges Genomics' CGC platfrom. The CGC went live in Nov 2015 when the CWL spec was still in Draft 2. There are differences between the `draft-2` and the version `v.1.0`.
+The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-draft 2 specifications. The CGC is still in CWL-draft2 specifications as of March 2017. There are differences between the `draft-2` and the current CWL version `v.1.0`.
 
 # Table of Contents
 1. [Required Software](https://github.com/TheJacksonLaboratory/CloudNeo/wiki#required-software)
@@ -73,13 +73,13 @@ sudo apt-get install git-core
 ## Building the  Docker Images
 
 The Dockerfiles used to develop the workflow are provided in the folder 'dockerfiles'. All the Dockerfile use ubuntu:14.0 version.
-To build the docker image, run the below commands. The command assume that you are in the CloudNeo directory.
+To build the docker image, run the commands shown below. It is assumed that you are in the CloudNeo directory.
 
 > ***Important Note:***
-Because of Licensing requirements, we are not providing the Docker images by themselves. We have provided the "Dockerfiles"  required to do build the images. Please follow the below commands to build the images.
+Because of Licensing requirements, we are not providing the Docker images by themselves. We have provided the "Dockerfiles"  required to do build the images. Please follow the commands shown below to build the images.
 
 > ***Important Note:***
-There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the author  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
+There is no direct link to download the netMHC and netMHCpan softwares. The softwares are emailed from the original authors  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). You need to copy the software (Linux) into the netMHC or netMHCpan dockerfile directory to build the image.
 
 > ***Note:*** Before you build the image, you need to download the netMHCpan software and place it in the netMHCpan  netMHCpan.v3.0a directory. Make sure you download the V.3.0a version and also check the Dockerfile file to see if the .tar.gz file name matches.This version uses Linux version to develop the Docker image.
 

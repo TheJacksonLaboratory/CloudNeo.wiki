@@ -119,7 +119,7 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 
 ## Download the reference files
 * 1. Variant Effect Predictor reference file: [homo_sapiens_vep_83_GRCh37.tar.gz](http://ftp.ensembl.org/pub/grch37/release-83/variation/VEP/homo_sapiens_vep_83_GRCh37.tar.gz).
-* 2. Hlaminer/IMGT database: [HLA-I_II_CDS.fasta](https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/HLA-I_II_CDS.fasta). The reference files can be obtained from the [same link](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
+* 2. Hlaminer/IMGT database: [HLA-I_II_CDS.fasta](https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/HLA-I_II_CDS.fasta). The reference files can be obtained from the [same link](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database). (all files starting with HLA-I_II_CDS.* must be copied)
 
 > instructions to build the IMGT/HLA database are here on [hlaminer github repository](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
 

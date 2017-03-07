@@ -127,6 +127,12 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 
 * Human Proteins (GRCh37.75) file:  [HumanProteins.GRCh37.75.csv](reference_files/HumanProteins.GRCh37.75.csv)
 
+* IMGT hla_prot.fasta file [hla_prot.fasta](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/hla_prot.fasta).
+```
+# The header in this file must be formated as below and renamed as netmhcpan-3.0.imgt.fasta
+cat hla_prot.fasta | perl -ne 'chomp;if(/\>\S+\s+(\S+)/){print ">$1\n";}else{print "$_\n";}' > netmhcpan-3.0.imgt.fasta
+```
+
 ## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.
 ```

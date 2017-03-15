@@ -129,24 +129,7 @@ The cloudneo.cwl CWL file has already the above docker images names (<name>:clou
 
 > >  Detailed information about the input specification is [described in the manual](http://cloudneo.readthedocs.io/en/latest/cloudneo/index.html#cloudneo-parameters).
 
-* Variant Effect Predictor reference file: [homo_sapiens_vep_83_GRCh37.tar.gz](http://ftp.ensembl.org/pub/grch37/release-83/variation/VEP/homo_sapiens_vep_83_GRCh37.tar.gz).
-* Hlaminer/IMGT database: [HLA-I_II_CDS.fasta](https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/HLA-I_II_CDS.fasta). The reference files can be obtained from the [same link](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database). (all files starting with HLA-I_II_CDS.* must be copied)
-
-> instructions to build the IMGT/HLA database are here on [hlaminer github repository](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
-
-https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/updateHLA-I_II_coding.sh
-
-
-
-* Hg19 GTF file: [Homo_sapiens.GRCh37.75.gtf.gz](http://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz)
-
-* Human Proteins (GRCh37.75) file:  [HumanProteins.GRCh37.75.csv](reference_files/HumanProteins.GRCh37.75.csv)
-
-* IMGT hla_prot.fasta file [hla_prot.fasta](ftp://ftp.ebi.ac.uk/pub/databases/ipd/imgt/hla/hla_prot.fasta).
-> ```
-> # The header in this file must be formated as below and renamed as netmhcpan-3.0.imgt.fasta
-> cat hla_prot.fasta | perl -ne 'chomp;if(/\>\S+\s+(\S+)/){print ">$1\n";}else{print "$_\n";}' > netmhcpan-3.0.imgt.fasta
-> ```
+Please refer the CGC manual for [detailed explanation about the inputs](http://cloudneo.readthedocs.io/en/latest/cloudneo/inputs.html#input-details). 
 
 ## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.

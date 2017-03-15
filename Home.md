@@ -17,13 +17,13 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
 * Docker images / software versions
- * bwa=v0.7.13
- * hlaminer=v1.3
- * Polysolver=v.10
- * netMHC=v4.0a 
- * netMHCpan=v3.0a
- * Python=2.7
- * samtools=1.3
+  * bwa=v0.7.13
+  * hlaminer=v1.3
+  * Polysolver=v.10
+  * netMHC=v4.0a 
+  * netMHCpan=v3.0a
+  * Python=2.7
+  * samtools=1.3
 
 ## Setting up the Environment
 To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).

@@ -122,7 +122,7 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	docker build -t vcf-parser:cloudneo dockerfiles/vcf-parser/Dockerfile .
 	
 ```
-The cloudneo.cwl CWL file has already the above docker images names (<name>:cloudneo). You need not edit the CWL file. If you have given a different name ( the -t parameter value), then please edit the CWL code to the correct name. To search for the docker images in the CWL, use the following pattern: ":cloudneo" 
+The cloudneo.cwl CWL file has already the above docker images names (\<name\>:cloudneo). You need not edit the CWL file. If you have given a different name ( the -t parameter value), then please edit the CWL code to the correct name. To search for the docker images in the CWL, use the following pattern: ":cloudneo" 
 
 
 ## Download the reference files

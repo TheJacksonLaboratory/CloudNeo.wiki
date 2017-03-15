@@ -21,7 +21,9 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
   * hlaminer=v1.3
   * Polysolver=v.10
   * netMHC=v4.0a 
+    * The softwares are emailed from the authors  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). 
   * netMHCpan=v3.0a
+    * The softwares are emailed from the authors  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCpan).
   * Python=2.7
   * samtools=1.3
 

@@ -18,7 +18,7 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
 * Docker images / software versions
  * bwa=v0.7.13
- * hlaminer=v.13
+ * hlaminer=v1.3
  * Polysolver=v.10
  * netMHC=v4.0a 
  * netMHCpan=v3.0a

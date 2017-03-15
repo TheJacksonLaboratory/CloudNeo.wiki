@@ -19,11 +19,11 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
 * Docker images / software versions
   * bwa=v0.7.13
   * hlaminer=v1.3
-  * Polysolver=v.10
+  * Polysolver=v1.0
   * netMHC=v4.0a 
-    * The softwares are emailed from the authors  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC). 
+    * The following [form](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC) must be filled to get the software. 
   * netMHCpan=v3.0a
-    * The softwares are emailed from the authors  after the following [form is filled](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCpan).
+    * The following [form](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCpan) must be filled to get the software..
   * Python=2.7
   * samtools=1.3
 
@@ -122,7 +122,7 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	docker build -t vcf-parser:cloudneo dockerfiles/vcf-parser/Dockerfile .
 	
 ```
-The cloudneo.cwl CWL file has already the above docker images names (\<name\>:cloudneo). You need not edit the CWL file. If you have given a different name ( the -t parameter value), then please edit the CWL code to the correct name. To search for the docker images in the CWL, use the following pattern: ":cloudneo" 
+The [cloudneo.cwl](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/cloudneo.cwl) CWL file has already the above docker images names (\<name\>:cloudneo). You need not edit the CWL file. If you have given a different name ( the -t parameter value), then please edit the CWL code to the correct name. To search for the docker images in the CWL, use the following pattern: ":cloudneo" 
 
 
 ## Download the reference files

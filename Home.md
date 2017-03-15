@@ -28,7 +28,7 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
   * samtools=1.3
 
 ```
-Note: The Dockerfiles point directly to repositories/links to download the respective tool, except for netmhcpan tool (there is no direct link to download the software).
+Note: The Dockerfiles point directly to repositories/links to download the respective tool, except for netmhcpan tool (there is no direct link to download netMHC).
 ```
 
 ## Setting up the Environment

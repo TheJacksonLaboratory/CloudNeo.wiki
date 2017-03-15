@@ -1,0 +1,1 @@
+For running CloudNeo on CGC, please refer to this [manual](http://cloudneo.readthedocs.io/en/latest/).

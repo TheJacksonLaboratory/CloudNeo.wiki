@@ -116,6 +116,8 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 	docker build -t vcf-parser:cloudneo dockerfiles/vcf-parser/Dockerfile .
 	
 ```
+The cloudneo.cwl CWL file has already the above docker images names (<name>:cloudneo). You need not edit the CWL file. If you have given a different name ( the -t parameter value), then please edit the CWL code to the correct name. To search for the docker images in the CWL, use the following pattern: ":cloudneo" 
+
 
 ## Download the reference files
 
@@ -125,6 +127,10 @@ There is no direct link to download the netMHC and netMHCpan softwares. The soft
 * Hlaminer/IMGT database: [HLA-I_II_CDS.fasta](https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/HLA-I_II_CDS.fasta). The reference files can be obtained from the [same link](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database). (all files starting with HLA-I_II_CDS.* must be copied)
 
 > instructions to build the IMGT/HLA database are here on [hlaminer github repository](https://github.com/warrenlr/HLAminer/tree/master/HLAminer_v1.3.1/database).
+
+https://github.com/warrenlr/HLAminer/blob/master/HLAminer_v1.3.1/database/updateHLA-I_II_coding.sh
+
+
 
 * Hg19 GTF file: [Homo_sapiens.GRCh37.75.gtf.gz](http://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz)
 

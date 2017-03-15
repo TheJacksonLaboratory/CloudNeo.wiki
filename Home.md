@@ -27,6 +27,10 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
   * Python=2.7
   * samtools=1.3
 
+```
+Note: The Dockerfiles point to direct repositories  to download the respective tool, except for netmhcpan tool (there is no direct link to download the software).
+```
+
 ## Setting up the Environment
 To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
 

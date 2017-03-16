@@ -32,7 +32,7 @@ Note: The Dockerfiles point directly to repositories/links to download the respe
 ```
 
 ## Setting up the Environment
-To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code).
+To setup the environment we need to install Docker, Java and Rabix (mainly for testing the CWL code). These instructions have been tested on Ubuntu system, but it should work on any Linux/Unix like systems.
 
 ### Install Docker (Ubuntu)
 * sudo apt-get update

@@ -131,6 +131,17 @@ The [cloudneo.cwl](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/
 
 Please refer the CGC manual for [detailed explanation about the inputs](http://cloudneo.readthedocs.io/en/latest/cloudneo/inputs.html#input-details). 
 
+To run this example, you need the following files
+ * netmhcpan-3.0.imgt.fasta
+ * sample.vcf
+ * homo_sapiens_vep_83_GRCh37.tar.gz
+ * Homo_sapiens.GRCh37.75.gtf
+ * HumanProteins.GRCh37.75.csv
+ * HLA-I_II_CDS.fasta
+ * sample.bam
+
+A [sample input specification file](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/example/inputs.json) has been included in the example repository.
+
 ## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.
 ```

@@ -140,7 +140,7 @@ To run this example, you need the following files
  * HLA-I_II_CDS.fasta
  * sample.bam
 
-A [sample input specification file](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/example/inputs.json) has been included in the example repository.
+A [sample input specification file](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/example/inputs.json) has been included in the example repository. Make sure the paths in the file point to the correct directory - directory where you have downloaded the reference files and input BAM and VCF files
 
 ## Running/Testing the CWL with the Rabix executor
 To test the CWL with Rabix, we have included some example sample files in the github repo. Please see the directory `test` in the repository. The `inputs.json` json file has paths corresponding to the `test` directory.

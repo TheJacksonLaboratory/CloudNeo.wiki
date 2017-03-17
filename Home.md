@@ -17,15 +17,15 @@ The workflow was developed on Seven Bridges Genomics' CGC platform using CWL-dra
 * [Java JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Rabix executor](https://github.com/rabix/bunny/tree/master/rabix-executor)
 * Docker images / software versions
-  * bwa=v0.7.13
-  * hlaminer=v1.3
-  * Polysolver=v1.0
-  * netMHC=v4.0a 
+  * [bwa](https://sourceforge.net/projects/bio-bwa/files/)=v0.7.13
+  * [hlaminer](https://github.com/warrenlr/HLAminer)=v1.3
+     * Here is note about the [license agreement for HLAminer](https://github.com/warrenlr/HLAminer#license-agreement) 
+  * [Polysolver](http://archive.broadinstitute.org/cancer/cga/polysolver_download)=v1.0
+  * [netMHC](http://www.cbs.dtu.dk/cgi-bin/sw_request?netMHC)=v4.0a 
     * The following [form](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC) must be filled to get the software. 
-  * netMHCpan=v3.0a
-    * The following [form](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCpan) must be filled to get the software..
-  * Python=2.7
-  * samtools=1.3
+  * [netMHCpan](http://www.cbs.dtu.dk/cgi-bin/sw_request?netMHCpan)=v3.0a
+    * The following [form](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCpan) must be filled to get the software.
+  * [samtools](https://github.com/samtools/samtools/tags)=1.3
 
 ```
 Note: The Dockerfiles point directly to repositories/links to download the respective tool, except for netmhcpan tool (there is no direct link to download netMHC).

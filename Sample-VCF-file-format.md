@@ -1,21 +1,19 @@
 The header should be like this
-docs/images/Picture1.png
+[[https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/docs/images/Picture1.png|alt=vcf-header]]
+
 
 Please note the chr notation in the header
  
-docs/images/Picture2.png
-
-
-
-
-
+[[https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/docs/images/Picture2.png|alt=chr-header]]
 
 
 If you don’t have a matched normal then use the following format
 
-docs/images/Picture3.png
+ 
+[[https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/docs/images/Picture3.png|alt=non-matched-normal]]
 
 
 If you have a matched normal then use the following format
  
-docs/images/Picture4.png
+ 
+[[https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/docs/images/Picture4.png|alt=matched-normal]]

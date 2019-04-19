@@ -133,12 +133,12 @@ Please refer the CGC manual for [detailed explanation about the inputs](http://c
 
 To run this example, you need the following files
  * netmhcpan-3.0.imgt.fasta
- * sample.vcf
+ * sample.vcf (see [VCF file format](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/Sample-VCF-file-format))
  * homo_sapiens_vep_83_GRCh37.tar.gz
  * Homo_sapiens.GRCh37.75.gtf
  * HumanProteins.GRCh37.75.csv
  * HLA-I_II_CDS.fasta
- * sample.bam
+ * sample.bam (not provided in the example folder)
 
 A [sample input specification file](https://github.com/TheJacksonLaboratory/CloudNeo/blob/master/example/inputs.json) has been included in the example repository. Make sure the paths in the file point to the correct directory - directory where you have downloaded the reference files and input BAM and VCF files (see [VCF file format](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/Sample-VCF-file-format)). The BAM and VCF files have not been provided. Please refer to the [Sample VCF file format](https://github.com/TheJacksonLaboratory/CloudNeo/wiki/Sample-VCF-file-format) guide.
 
